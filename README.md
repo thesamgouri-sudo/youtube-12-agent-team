@@ -1,4 +1,4 @@
-# youtube-agent-team
+# youtube-12-agent-team
 
 **One YouTube channel. Twelve AI agents. The full pipeline — research to revenue.**
 
