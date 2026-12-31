@@ -1,0 +1,6 @@
+# Private channel data — never commit
+private/
+*.local.md
+analytics-exports/
+.env
+.DS_Store
