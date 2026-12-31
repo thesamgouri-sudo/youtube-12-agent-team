@@ -1,4 +1,4 @@
-# Contributing to youtube-agent-team
+# Contributing to youtube-12-agent-team
 
 Start with a moment where a creator had to redo work. A chapter points to a discarded take. A pitch invents a rate. A Hindi thumbnail fits in a document and clips on a phone.
 
